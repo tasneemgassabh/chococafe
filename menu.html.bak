@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChocoCafe</title>
+  <link rel="stylesheet" href="css/styleMenu.css">
+  <!-- Start WOWSlider.com HEAD section -->
+  <link rel="stylesheet" type="text/css" href="engine0/style.css" />
+  <script type="text/javascript" src="engine0/jquery.js"></script>
+  <!-- End WOWSlider.com HEAD section -->
+   <!-- Start WOWSlider.com HEAD section -->
+  <link rel="stylesheet" type="text/css" href="engine1/style.css" />
+  <script type="text/javascript" src="engine1/jquery.js"></script>
+  <!-- End WOWSlider.com HEAD section -->
+	
+<body>
+    
+    <header>
+    <div class="container">
+    
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="menu.html">القائمة</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+          <li><a href="account.html">الحساب</a></li>
+        </ul>
+      </nav>
+
+      <h1 class="logo"> <span>C</span>hoco<span>C</span>afe ☕</h1>
+    </div>
+  </header>
+  
+	
+   
+<main>
+  
+    <section class="coad drink">
+      
+      <div class="coad2 div_drink2"></div>
+	
+      <div class="coad1 div_drink">
+	<!-- Start WOWSlider.com BODY section --> <!-- add to the <body> of your page -->
+	<div id="wowslider-container0">
+	<div class="ws_images"><ul>
+		<li><img src="data0/images/drink1.jpg" alt="Price : $ 4.50" title="Price : $ 4.50" id="wows0_0"/></li>
+		<li><a href="http://wowslider.net"><img src="data0/images/drink2.jpg" alt="slider html" title="Price : $ 4.50" id="wows0_1"/></a></li>
+		<li><img src="data0/images/drink___2.jpg" alt="Price : $ 4.0" title="Price : $ 4.0" id="wows0_2"/></li>
+	</ul></div>
+	<div class="ws_bullets"><div>
+		<a href="#" title="Price : $ 4.50"><span><img src="data0/tooltips/drink1.jpg" alt="Price : $ 4.50"/>1</span></a>
+		<a href="#" title="Price : $ 4.50"><span><img src="data0/tooltips/drink2.jpg" alt="Price : $ 4.50"/>2</span></a>
+		<a href="#" title="Price : $ 4.0"><span><img src="data0/tooltips/drink___2.jpg" alt="Price : $ 4.0"/>3</span></a>
+	</div></div><div class="ws_script" style="position:absolute;left:-99%"><a href="http://wowslider.net">slideshow html code</a> by WOWSlider.com v9.0</div>
+	<div class="ws_shadow"></div>
+	</div>	
+	<script type="text/javascript" src="engine0/wowslider.js"></script>
+	<script type="text/javascript" src="engine0/script.js"></script>
+	<!-- End WOWSlider.com BODY section -->
+
+              
+          
+          </div>
+
+                
+    </section>
+    <!-- ============================== -->
+    <!-- ========================= -->
+   
+    <section class="coad macro">
+
+      <div class="coad2 div_macro2">par</div>
+      <div class="coad1 div_macro">
+	<!-- Start WOWSlider.com BODY section --> <!-- add to the <body> of your page -->
+	<div id="wowslider-container1">
+	<div class="ws_images"><ul>
+		<li><img src="data1/images/4aa2095785bfb87b9fc479c2c75c21f8.jpg" alt="Price : $ 5.50" title="Price : $ 5.50" id="wows1_0"/></li>
+		<li><a href="http://wowslider.net"><img src="data1/images/18.jpg" alt="image slider" title="Price : $ 6.0" id="wows1_1"/></a></li>
+		<li><img src="data1/images/cake2.jpg" alt="Price : $ 6.0" title="Price : $ 6.0" id="wows1_2"/></li>
+	</ul></div>
+	<div class="ws_bullets"><div>
+		<a href="#" title="Price : $ 5.50"><span><img src="data1/tooltips/4aa2095785bfb87b9fc479c2c75c21f8.jpg" alt="Price : $ 5.50"/>1</span></a>
+		<a href="#" title="Price : $ 6.0"><span><img src="data1/tooltips/18.jpg" alt="Price : $ 6.0"/>2</span></a>
+		<a href="#" title="Price : $ 6.0"><span><img src="data1/tooltips/cake2.jpg" alt="Price : $ 6.0"/>3</span></a>
+	</div></div><div class="ws_script" style="position:absolute;left:-99%"><a href="http://wowslider.net">css image gallery</a> by WOWSlider.com v9.0</div>
+	<div class="ws_shadow"></div>
+	</div>	
+	<script type="text/javascript" src="engine1/wowslider.js"></script>
+	<script type="text/javascript" src="engine1/script.js"></script>
+	<!-- End WOWSlider.com BODY section -->
+	
+    </section>
+    <section class="coad cake">
+
+          <div class="coad2 div_cake2">par</div>
+          <div class="coad1 div_cake">
+
+          </div>
+                
+    </section>
+  </main>
+</body>
+ 
+	
+
+
+
+
+	
+	

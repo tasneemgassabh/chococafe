@@ -1,0 +1,390 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+ 
+}
+body {
+  display: flex;
+  flex-direction:column;
+  background-color: #f8f5f2; 
+  font-family: sans-serif;
+  min-height: 100vh
+}
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #3e2723; 
+  color: white;
+  padding: 15px 20px;
+  z-index: 1000;
+}
+
+.custom-navbar {
+  background-color: #2c2c2c;
+}
+.custom-navbar {
+  background-color: #3e2723 !important; 
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo span {
+  color: #e3b07d; }
+
+
+.navbar-nav .nav-link {
+  font-size: 15px;
+  font-weight: bold;
+  color: white !important;
+  margin-left: 15px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  background-color: #5d4037;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #f9c998 !important;
+  background-color: #795548;
+  transform: scale(1.1);
+}
+
+
+.navbar-toggler {
+  border-color: #fff;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}.logo {
+  color: #fff !important;  
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+
+.logo span {
+  color: #e3b07d;
+}
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  text-align: center;
+  height: 100vh;
+ 
+}
+
+.bg-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(121, 85, 72, 0.567);
+  padding: 25px;
+  border-radius: 10px;
+}
+.hero-content p{
+  font-size: 20px;
+}
+
+.hero-content .btn ,.btn-prices {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #5d4037;
+  color: white;
+  text-decoration: none;
+  margin-top: 15px;
+  border-radius: 10px;
+  transition:  0.6s ;
+  font-size: 20px;
+}
+
+.hero-content .btn:hover, .btn-prices:hover {
+  color: #f9c998;
+  background-color:#795548;
+  transform: scale(1.1);
+}
+
+.gallery{
+  margin-top: 30px;
+  display: flex;
+  flex-direction:column;
+  text-align: center;
+}
+
+.gallery-container{
+  display: flex;
+  flex-direction: row;
+  gap:30px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+}
+
+.gallery-container img{
+ width: 27%;
+ height: 27%;
+ border-radius: 20px;
+ transition: 0.6s;
+}
+.gallery-container img:hover, .about img:hover{
+  transform: scale(1.1);
+}
+
+.about{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 50px 0;
+  gap:10px;
+  
+}
+.about img{
+ width: 35%;
+ height: 35%;
+ border-radius: 20px;
+ transition: 0.6s;
+}
+.about p, .about h2{
+
+  color: #3e2723;
+}
+
+footer {
+  background: #3e2723;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.menu{
+  display: flex;
+  flex-direction:column;
+  margin: 7%;
+  gap: 40px;
+  color: #3e2723;
+  font-size: 2vw;
+  font-weight: bold;
+}
+
+.par-wow{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+ 
+ }
+.par-wow .coad-menu{
+  width: 50%;
+  height: 100%
+}
+
+.btn-prices{
+  margin-top: 50px;
+}
+
+.main-account ,.main-contact, .main-register {
+  display: flex;      
+  justify-content: center; 
+  gap: 30px;                
+  padding: 40px;
+  flex-grow: 1;
+  margin-top: 7%;
+  
+}
+
+.account-card ,.contact-form, .contact-icons, .register-form{
+ 
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  flex-grow: 1 ;         
+  max-width: 400px;
+  
+}
+
+.account-card h2,.contact-form h2 , .contact-icons  h2, .register-form h2{
+  text-align: center;
+  color: #5c4033;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 5px 5px;
+  color: #5c4033;
+  font-weight: bold;
+}
+
+input , textarea{
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #5c4033;
+  box-shadow: 0 0 5px rgba(92, 64, 51, 0.4);
+}
+
+.account-card button,.contact-form button, .register-form button{
+  width: 100%;
+  padding: 10px;
+  background-color: #5c4033;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.account-card button:hover,.contact-form button:hover, .register-form button:hover{
+  background-color: #3e2a1f;
+}
+
+.signup-link  {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-link a {
+  color: #5c4033;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+.contact-form textarea {
+  min-height: 80px;
+}
+
+.contact-icons {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-icons .icons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 50px;
+  font-size: 16px;         
+  color: #5c4033;
+  text-align: center;
+}
+.icon-shape {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 30px;
+}
+
+.icon p {
+  font-weight: bold;
+  padding: 10px;
+}
+
+.icon a {
+  display: inline-block;
+  color: #5c4033;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.icon a:hover {
+  text-decoration: underline;
+  transform: scale(1.1)  ;
+  color: #3e2a1f;
+
+}
+
+.bi {
+  color: #5c4033;
+  display: inline-block;
+  transition:  0.3s;
+}
+
+.bi:hover {
+  transform: translateY(-5px)  ;
+  color: #3e2a1f;
+}
+
+
+@media (max-width: 800px) {
+  .main-contact,.main-account,.menu{
+    flex-direction: column;
+    padding: 20px;
+    margin-top: 20%;
+  }
+}
+
+@media (max-width: 500px) {
+  .contact-form, .contact-icons {
+    max-width: 100%;
+  }
+}
+
+
+.menu-table {
+  width: 90%;
+  margin: 150px auto;
+  text-align: center;
+}
+
+.menu-table h2 {
+  margin-bottom: 20px;
+  color: #5c4033;
+}
+
+table {
+  width: 100%;
+  background-color: #fff;
+}
+
+thead {
+  background-color: #5c4033;
+  color: #fff;
+}
+.menu-tr:hover{
+  background-color: #3e2723;
+}
+th, td {
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #e6ccb2;
+}
